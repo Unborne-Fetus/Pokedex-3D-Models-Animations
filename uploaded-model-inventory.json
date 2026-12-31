@@ -1,9 +1,9 @@
 {
   "format": 1,
   "source": "github-model-file-inventory",
-  "count": 695,
-  "totalBytes": 564320684,
-  "note": "National Dex audited against source model IDs; wrong Pokémon files are removed or relocated. Missing species display no substitute.",
+  "count": 946,
+  "totalBytes": 934369152,
+  "note": "National Dex audited against source model IDs; wrong Pok\u00e9mon files are removed or relocated. Missing species display no substitute.",
   "entries": [
     {
       "dex": 1,
@@ -96,6 +96,36 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 10,
+      "path": "0010/regular.glb",
+      "bytes": 306908,
+      "sha": "624d8193e07cbb58047050c11d553bd1066b19cf",
+      "sourceBlobSha": "624d8193e07cbb58047050c11d553bd1066b19cf",
+      "sourceGame": "swsh",
+      "sourceModelId": 10,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 11,
+      "path": "0011/regular.glb",
+      "bytes": 289216,
+      "sha": "e7e08e63cabf02074c9ab34ac2ca51431a314864",
+      "sourceBlobSha": "e7e08e63cabf02074c9ab34ac2ca51431a314864",
+      "sourceGame": "swsh",
+      "sourceModelId": 11,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 12,
+      "path": "0012/regular.glb",
+      "bytes": 510436,
+      "sha": "5db6f154f17e79ed1586ce2c8291b46e000411a9",
+      "sourceBlobSha": "5db6f154f17e79ed1586ce2c8291b46e000411a9",
+      "sourceGame": "swsh",
+      "sourceModelId": 12,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 13,
       "path": "0013/regular.glb",
       "bytes": 511968,
@@ -156,6 +186,46 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 19,
+      "path": "0019/regular.glb",
+      "bytes": 473104,
+      "sha": "a24b1f3d355d6adca9b02e94ec35622162c22699",
+      "sourceBlobSha": "a24b1f3d355d6adca9b02e94ec35622162c22699",
+      "sourceGame": "lgpe",
+      "sourceModelId": 19,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 20,
+      "path": "0020/regular.glb",
+      "bytes": 560120,
+      "sha": "2425930ec1be61dfb8761e055a800eb6af57a608",
+      "sourceBlobSha": "2425930ec1be61dfb8761e055a800eb6af57a608",
+      "sourceGame": "lgpe",
+      "sourceModelId": 20,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 21,
+      "path": "0021/regular.glb",
+      "bytes": 733976,
+      "sha": "222a5756b917057728426a783013ae49e724356c",
+      "sourceBlobSha": "222a5756b917057728426a783013ae49e724356c",
+      "sourceGame": "lgpe",
+      "sourceModelId": 21,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 22,
+      "path": "0022/regular.glb",
+      "bytes": 849592,
+      "sha": "312737ee31154d494dfc0e3ffa998106f83b6a90",
+      "sourceBlobSha": "312737ee31154d494dfc0e3ffa998106f83b6a90",
+      "sourceGame": "lgpe",
+      "sourceModelId": 22,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 23,
       "path": "0023/regular.glb",
       "bytes": 352008,
@@ -194,6 +264,86 @@
       "sourceGame": "ZA-Poke",
       "sourceModelId": 26,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 27,
+      "path": "0027/regular.glb",
+      "bytes": 1790460,
+      "sha": "e056f05d711ccc128763ced4358326e7d8c332d8",
+      "sourceBlobSha": "e056f05d711ccc128763ced4358326e7d8c332d8",
+      "sourceGame": "sv",
+      "sourceModelId": 27,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 28,
+      "path": "0028/regular.glb",
+      "bytes": 1323576,
+      "sha": "28ca1c57e1a8588349adc66ef03975fc174450be",
+      "sourceBlobSha": "28ca1c57e1a8588349adc66ef03975fc174450be",
+      "sourceGame": "sv",
+      "sourceModelId": 28,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 29,
+      "path": "0029/regular.glb",
+      "bytes": 378872,
+      "sha": "f12c242d26aed4b3ed26cc1a1a815c50b656e901",
+      "sourceBlobSha": "f12c242d26aed4b3ed26cc1a1a815c50b656e901",
+      "sourceGame": "swsh",
+      "sourceModelId": 29,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 30,
+      "path": "0030/regular.glb",
+      "bytes": 408676,
+      "sha": "d21f118f133368bb56b614f913d167805bcd0e22",
+      "sourceBlobSha": "d21f118f133368bb56b614f913d167805bcd0e22",
+      "sourceGame": "swsh",
+      "sourceModelId": 30,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 31,
+      "path": "0031/regular.glb",
+      "bytes": 428168,
+      "sha": "51ecc007b2c7b8a4ad7ec573924429c54be3a857",
+      "sourceBlobSha": "51ecc007b2c7b8a4ad7ec573924429c54be3a857",
+      "sourceGame": "swsh",
+      "sourceModelId": 31,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 32,
+      "path": "0032/regular.glb",
+      "bytes": 370796,
+      "sha": "21bac441dfc41e4b7e873361aabbdf0666a2cfba",
+      "sourceBlobSha": "21bac441dfc41e4b7e873361aabbdf0666a2cfba",
+      "sourceGame": "swsh",
+      "sourceModelId": 32,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 33,
+      "path": "0033/regular.glb",
+      "bytes": 413792,
+      "sha": "27282730f5a8ed1efc8786bf10cbc87352634025",
+      "sourceBlobSha": "27282730f5a8ed1efc8786bf10cbc87352634025",
+      "sourceGame": "swsh",
+      "sourceModelId": 33,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 34,
+      "path": "0034/regular.glb",
+      "bytes": 513728,
+      "sha": "09874beb4ae1624199b13ea67a73f275c5fbbf5c",
+      "sourceBlobSha": "09874beb4ae1624199b13ea67a73f275c5fbbf5c",
+      "sourceGame": "swsh",
+      "sourceModelId": 34,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 35,
@@ -444,6 +594,36 @@
       "sourceGame": "SV-Poke",
       "sourceModelId": 59,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 60,
+      "path": "0060/regular.glb",
+      "bytes": 619740,
+      "sha": "9f4dfcace779b4d1fb84cd65706bd51719b7dbe6",
+      "sourceBlobSha": "9f4dfcace779b4d1fb84cd65706bd51719b7dbe6",
+      "sourceGame": "sv",
+      "sourceModelId": 60,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 61,
+      "path": "0061/regular.glb",
+      "bytes": 766092,
+      "sha": "e11ecc9af00cf873fb1046088026d9c5544dcc35",
+      "sourceBlobSha": "e11ecc9af00cf873fb1046088026d9c5544dcc35",
+      "sourceGame": "sv",
+      "sourceModelId": 61,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 62,
+      "path": "0062/regular.glb",
+      "bytes": 734264,
+      "sha": "fc8b61c0585992fa0cc44194a84d2c6368b9b9bb",
+      "sourceBlobSha": "fc8b61c0585992fa0cc44194a84d2c6368b9b9bb",
+      "sourceGame": "sv",
+      "sourceModelId": 62,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 63,
@@ -796,6 +976,26 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 98,
+      "path": "0098/regular.glb",
+      "bytes": 458376,
+      "sha": "aa61db6d0481cc0f2a1e69300ab5a39ed114238a",
+      "sourceBlobSha": "aa61db6d0481cc0f2a1e69300ab5a39ed114238a",
+      "sourceGame": "swsh",
+      "sourceModelId": 98,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 99,
+      "path": "0099/regular.glb",
+      "bytes": 502048,
+      "sha": "f789636e0d398422c19ec90eba78bc8d7053adf5",
+      "sourceBlobSha": "f789636e0d398422c19ec90eba78bc8d7053adf5",
+      "sourceGame": "swsh",
+      "sourceModelId": 99,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 100,
       "path": "0100/regular.glb",
       "bytes": 657804,
@@ -886,6 +1086,26 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 109,
+      "path": "0109/regular.glb",
+      "bytes": 1000688,
+      "sha": "631b4c004e09b882b27929613b810d5a5ce0550a",
+      "sourceBlobSha": "631b4c004e09b882b27929613b810d5a5ce0550a",
+      "sourceGame": "sv",
+      "sourceModelId": 109,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 110,
+      "path": "0110/regular.glb",
+      "bytes": 1357776,
+      "sha": "9d5e9596c536f32362b2678a957ee14dcb75e880",
+      "sourceBlobSha": "9d5e9596c536f32362b2678a957ee14dcb75e880",
+      "sourceGame": "sv",
+      "sourceModelId": 110,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 111,
       "path": "0111/regular.glb",
       "bytes": 433484,
@@ -956,6 +1176,26 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 118,
+      "path": "0118/regular.glb",
+      "bytes": 523544,
+      "sha": "bbc41c3530a231b99a55437a604ce0b3c7d2081b",
+      "sourceBlobSha": "bbc41c3530a231b99a55437a604ce0b3c7d2081b",
+      "sourceGame": "swsh",
+      "sourceModelId": 118,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 119,
+      "path": "0119/regular.glb",
+      "bytes": 460692,
+      "sha": "f4189069a3d34f9dda7ad75b085a9bc34631e04b",
+      "sourceBlobSha": "f4189069a3d34f9dda7ad75b085a9bc34631e04b",
+      "sourceGame": "swsh",
+      "sourceModelId": 119,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 120,
       "path": "0120/regular.glb",
       "bytes": 417204,
@@ -994,6 +1234,16 @@
       "sourceGame": "ZA-Poke",
       "sourceModelId": 123,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 124,
+      "path": "0124/regular.glb",
+      "bytes": 606472,
+      "sha": "fc4c3db7bf95f82b886efa8c9cae1d7a98966674",
+      "sourceBlobSha": "fc4c3db7bf95f82b886efa8c9cae1d7a98966674",
+      "sourceGame": "swsh",
+      "sourceModelId": 124,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 125,
@@ -1124,6 +1374,46 @@
       "sourceGame": "ZA-PokeDLC",
       "sourceModelId": 137,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 138,
+      "path": "0138/regular.glb",
+      "bytes": 400160,
+      "sha": "d783277e5db2b5f5c3de03cabfe63bbf50ef7719",
+      "sourceBlobSha": "d783277e5db2b5f5c3de03cabfe63bbf50ef7719",
+      "sourceGame": "swsh",
+      "sourceModelId": 138,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 139,
+      "path": "0139/regular.glb",
+      "bytes": 549096,
+      "sha": "abc55cf3d8876ade5362a5d956b8eceeb145ef11",
+      "sourceBlobSha": "abc55cf3d8876ade5362a5d956b8eceeb145ef11",
+      "sourceGame": "swsh",
+      "sourceModelId": 139,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 140,
+      "path": "0140/regular.glb",
+      "bytes": 251668,
+      "sha": "2cc316ecb3b3270ba42acda4b538ba0b610ecd1b",
+      "sourceBlobSha": "2cc316ecb3b3270ba42acda4b538ba0b610ecd1b",
+      "sourceGame": "swsh",
+      "sourceModelId": 140,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 141,
+      "path": "0141/regular.glb",
+      "bytes": 469024,
+      "sha": "e9ccbec5d08dc3d34fdc4ae60ce57471639ef8c1",
+      "sourceBlobSha": "e9ccbec5d08dc3d34fdc4ae60ce57471639ef8c1",
+      "sourceGame": "swsh",
+      "sourceModelId": 141,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 142,
@@ -1316,6 +1606,46 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 161,
+      "path": "0161/regular.glb",
+      "bytes": 1445760,
+      "sha": "80988c269cee2bf3d8f0c1bb75cfc00b5b4de890",
+      "sourceBlobSha": "80988c269cee2bf3d8f0c1bb75cfc00b5b4de890",
+      "sourceGame": "sv",
+      "sourceModelId": 161,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 162,
+      "path": "0162/regular.glb",
+      "bytes": 1675392,
+      "sha": "2bcc6a5e5227c550f17ffcfe6572c660d9f66b83",
+      "sourceBlobSha": "2bcc6a5e5227c550f17ffcfe6572c660d9f66b83",
+      "sourceGame": "sv",
+      "sourceModelId": 162,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 163,
+      "path": "0163/regular.glb",
+      "bytes": 2375684,
+      "sha": "1a1fef718e503812100bd9b766f1f041bfe6df66",
+      "sourceBlobSha": "1a1fef718e503812100bd9b766f1f041bfe6df66",
+      "sourceGame": "sv",
+      "sourceModelId": 163,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 164,
+      "path": "0164/regular.glb",
+      "bytes": 2238048,
+      "sha": "02f60919fd620d5bb4b25fce31e3968da05ba102",
+      "sourceBlobSha": "02f60919fd620d5bb4b25fce31e3968da05ba102",
+      "sourceGame": "sv",
+      "sourceModelId": 164,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 167,
       "path": "0167/regular.glb",
       "bytes": 565240,
@@ -1416,6 +1746,26 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 177,
+      "path": "0177/regular.glb",
+      "bytes": 293592,
+      "sha": "d7ad61ee507b552534f2a7a7aab16e81c411a35e",
+      "sourceBlobSha": "d7ad61ee507b552534f2a7a7aab16e81c411a35e",
+      "sourceGame": "swsh",
+      "sourceModelId": 177,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 178,
+      "path": "0178/regular.glb",
+      "bytes": 451296,
+      "sha": "f0190d83b11af831d4bb9f5d5c282cba2691b70f",
+      "sourceBlobSha": "f0190d83b11af831d4bb9f5d5c282cba2691b70f",
+      "sourceGame": "swsh",
+      "sourceModelId": 178,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 179,
       "path": "0179/regular.glb",
       "bytes": 827056,
@@ -1484,6 +1834,16 @@
       "sourceGame": "LA-Poke",
       "sourceModelId": 185,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 186,
+      "path": "0186/regular.glb",
+      "bytes": 789288,
+      "sha": "567b9b86cbbc448670ec4cd64d74bdbf414c6896",
+      "sourceBlobSha": "567b9b86cbbc448670ec4cd64d74bdbf414c6896",
+      "sourceGame": "sv",
+      "sourceModelId": 186,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 187,
@@ -1626,6 +1986,16 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 202,
+      "path": "0202/regular.glb",
+      "bytes": 365144,
+      "sha": "654d00719c66bb5b105016aad835ab12e0971fd9",
+      "sourceBlobSha": "654d00719c66bb5b105016aad835ab12e0971fd9",
+      "sourceGame": "swsh",
+      "sourceModelId": 202,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 203,
       "path": "0203/regular.glb",
       "bytes": 1459520,
@@ -1726,6 +2096,16 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 213,
+      "path": "0213/regular.glb",
+      "bytes": 355088,
+      "sha": "c5e3d56c9c6dd51a97e261ab029dfbcaa8289315",
+      "sourceBlobSha": "c5e3d56c9c6dd51a97e261ab029dfbcaa8289315",
+      "sourceGame": "swsh",
+      "sourceModelId": 213,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 214,
       "path": "0214/regular.glb",
       "bytes": 591260,
@@ -1764,6 +2144,26 @@
       "sourceGame": "LA-Poke",
       "sourceModelId": 217,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 218,
+      "path": "0218/regular.glb",
+      "bytes": 1619856,
+      "sha": "ac33757ca534bbb81dec162b168be2422c95924f",
+      "sourceBlobSha": "ac33757ca534bbb81dec162b168be2422c95924f",
+      "sourceGame": "sv",
+      "sourceModelId": 218,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 219,
+      "path": "0219/regular.glb",
+      "bytes": 2533132,
+      "sha": "f00632e9b163a8bdab3893500a8eb04d53e30945",
+      "sourceBlobSha": "f00632e9b163a8bdab3893500a8eb04d53e30945",
+      "sourceGame": "sv",
+      "sourceModelId": 219,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 220,
@@ -1936,6 +2336,16 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 238,
+      "path": "0238/regular.glb",
+      "bytes": 397904,
+      "sha": "ed6ba7a3de83d5171477f4584d0a561b6eacd7f6",
+      "sourceBlobSha": "ed6ba7a3de83d5171477f4584d0a561b6eacd7f6",
+      "sourceGame": "swsh",
+      "sourceModelId": 238,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 239,
       "path": "0239/regular.glb",
       "bytes": 264140,
@@ -1954,6 +2364,16 @@
       "sourceGame": "LA-Poke",
       "sourceModelId": 240,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 241,
+      "path": "0241/regular.glb",
+      "bytes": 496684,
+      "sha": "ee4c34a2eff9b6536434b9e1fcb4eb16b2c6e416",
+      "sourceBlobSha": "ee4c34a2eff9b6536434b9e1fcb4eb16b2c6e416",
+      "sourceGame": "swsh",
+      "sourceModelId": 241,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 242,
@@ -2046,6 +2466,16 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 251,
+      "path": "0251/regular.glb",
+      "bytes": 469556,
+      "sha": "41febe08d5cdc165a54b4a1e4dbddb07b84ed949",
+      "sourceBlobSha": "41febe08d5cdc165a54b4a1e4dbddb07b84ed949",
+      "sourceGame": "swsh",
+      "sourceModelId": 251,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 252,
       "path": "0252/regular.glb",
       "bytes": 454244,
@@ -2136,6 +2566,46 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 261,
+      "path": "0261/regular.glb",
+      "bytes": 2633488,
+      "sha": "c5fcfd3b09ab9d5c1d915e5a208111d05cd0b7cd",
+      "sourceBlobSha": "c5fcfd3b09ab9d5c1d915e5a208111d05cd0b7cd",
+      "sourceGame": "sv",
+      "sourceModelId": 261,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 262,
+      "path": "0262/regular.glb",
+      "bytes": 3161176,
+      "sha": "476c66295217cefd7476e92c7b0a08997a15917a",
+      "sourceBlobSha": "476c66295217cefd7476e92c7b0a08997a15917a",
+      "sourceGame": "sv",
+      "sourceModelId": 262,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 263,
+      "path": "0263/regular.glb",
+      "bytes": 500584,
+      "sha": "3ccdb32f92244f869d0818bf847b160327fbc414",
+      "sourceBlobSha": "3ccdb32f92244f869d0818bf847b160327fbc414",
+      "sourceGame": "swsh",
+      "sourceModelId": 263,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 264,
+      "path": "0264/regular.glb",
+      "bytes": 469164,
+      "sha": "366d608f4f7a6b9394c603a097eba4be1844c307",
+      "sourceBlobSha": "366d608f4f7a6b9394c603a097eba4be1844c307",
+      "sourceGame": "swsh",
+      "sourceModelId": 264,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 265,
       "path": "0265/regular.glb",
       "bytes": 298724,
@@ -2184,6 +2654,66 @@
       "sourceGame": "LA-Poke",
       "sourceModelId": 269,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 270,
+      "path": "0270/regular.glb",
+      "bytes": 1087052,
+      "sha": "632411c93c9583fe24fc5efe7bc6e93be1d85183",
+      "sourceBlobSha": "632411c93c9583fe24fc5efe7bc6e93be1d85183",
+      "sourceGame": "sv",
+      "sourceModelId": 270,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 271,
+      "path": "0271/regular.glb",
+      "bytes": 1691900,
+      "sha": "6589bfcbbada04274fde94ce6a0f72de7852ba39",
+      "sourceBlobSha": "6589bfcbbada04274fde94ce6a0f72de7852ba39",
+      "sourceGame": "sv",
+      "sourceModelId": 271,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 272,
+      "path": "0272/regular.glb",
+      "bytes": 2920824,
+      "sha": "f9ceeec55799742eee42f1c167120d31adbc1ff4",
+      "sourceBlobSha": "f9ceeec55799742eee42f1c167120d31adbc1ff4",
+      "sourceGame": "sv",
+      "sourceModelId": 272,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 273,
+      "path": "0273/regular.glb",
+      "bytes": 1285340,
+      "sha": "ddcd0e48f417d741878fc6886735373120c78032",
+      "sourceBlobSha": "ddcd0e48f417d741878fc6886735373120c78032",
+      "sourceGame": "sv",
+      "sourceModelId": 273,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 274,
+      "path": "0274/regular.glb",
+      "bytes": 2241700,
+      "sha": "6416bb0fc310afb03e4e1c0babafad3b6d892c69",
+      "sourceBlobSha": "6416bb0fc310afb03e4e1c0babafad3b6d892c69",
+      "sourceGame": "sv",
+      "sourceModelId": 274,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 275,
+      "path": "0275/regular.glb",
+      "bytes": 2213760,
+      "sha": "8fc13cae73932d134e944f517c363bdabce9525b",
+      "sourceBlobSha": "8fc13cae73932d134e944f517c363bdabce9525b",
+      "sourceGame": "sv",
+      "sourceModelId": 275,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 278,
@@ -2304,6 +2834,56 @@
       "sourceGame": "SV-Poke",
       "sourceModelId": 289,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 290,
+      "path": "0290/regular.glb",
+      "bytes": 378524,
+      "sha": "567f8a06d9de1dc37d761b1235a5cc83bba0f40e",
+      "sourceBlobSha": "567f8a06d9de1dc37d761b1235a5cc83bba0f40e",
+      "sourceGame": "swsh",
+      "sourceModelId": 290,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 291,
+      "path": "0291/regular.glb",
+      "bytes": 544932,
+      "sha": "6f2a265e373343a48596a834c025029254f66a5c",
+      "sourceBlobSha": "6f2a265e373343a48596a834c025029254f66a5c",
+      "sourceGame": "swsh",
+      "sourceModelId": 291,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 293,
+      "path": "0293/regular.glb",
+      "bytes": 258856,
+      "sha": "ae9f8bf103d331d29e1a838fb6801f96b18c2e88",
+      "sourceBlobSha": "ae9f8bf103d331d29e1a838fb6801f96b18c2e88",
+      "sourceGame": "swsh",
+      "sourceModelId": 293,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 294,
+      "path": "0294/regular.glb",
+      "bytes": 497792,
+      "sha": "c9be4cbd675f06d134098622637e4aebde8dd942",
+      "sourceBlobSha": "c9be4cbd675f06d134098622637e4aebde8dd942",
+      "sourceGame": "swsh",
+      "sourceModelId": 294,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 295,
+      "path": "0295/regular.glb",
+      "bytes": 586096,
+      "sha": "898a1d21985ee83e35c057d6bbb37b18483b6998",
+      "sourceBlobSha": "898a1d21985ee83e35c057d6bbb37b18483b6998",
+      "sourceGame": "swsh",
+      "sourceModelId": 295,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 296,
@@ -2456,6 +3036,26 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 313,
+      "path": "0313/regular.glb",
+      "bytes": 1338004,
+      "sha": "3a6503018d662395ccac7af9694ba2a3000e2182",
+      "sourceBlobSha": "3a6503018d662395ccac7af9694ba2a3000e2182",
+      "sourceGame": "sv",
+      "sourceModelId": 313,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 314,
+      "path": "0314/regular.glb",
+      "bytes": 1157176,
+      "sha": "7faa83c381af427a9530a500d14cc0bb9b8644b8",
+      "sourceBlobSha": "7faa83c381af427a9530a500d14cc0bb9b8644b8",
+      "sourceGame": "sv",
+      "sourceModelId": 314,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 315,
       "path": "0315/regular.glb",
       "bytes": 597364,
@@ -2504,6 +3104,26 @@
       "sourceGame": "ZA-Poke",
       "sourceModelId": 319,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 320,
+      "path": "0320/regular.glb",
+      "bytes": 272908,
+      "sha": "73cc7aba636457e275d701820dcf406072134d74",
+      "sourceBlobSha": "73cc7aba636457e275d701820dcf406072134d74",
+      "sourceGame": "swsh",
+      "sourceModelId": 320,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 321,
+      "path": "0321/regular.glb",
+      "bytes": 488560,
+      "sha": "241d25966af30d0ec15757e8e65a3aebe4d29900",
+      "sourceBlobSha": "241d25966af30d0ec15757e8e65a3aebe4d29900",
+      "sourceGame": "swsh",
+      "sourceModelId": 321,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 322,
@@ -2646,6 +3266,16 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 337,
+      "path": "0337/regular.glb",
+      "bytes": 296412,
+      "sha": "f0b23fe17276a524eeaec24b0d7bb7fd6e414f2d",
+      "sourceBlobSha": "f0b23fe17276a524eeaec24b0d7bb7fd6e414f2d",
+      "sourceGame": "swsh",
+      "sourceModelId": 337,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 339,
       "path": "0339/regular.glb",
       "bytes": 305564,
@@ -2664,6 +3294,86 @@
       "sourceGame": "LA-Poke",
       "sourceModelId": 340,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 341,
+      "path": "0341/regular.glb",
+      "bytes": 1356752,
+      "sha": "d0c31cc7cf793db48a26174b800956dd47842326",
+      "sourceBlobSha": "d0c31cc7cf793db48a26174b800956dd47842326",
+      "sourceGame": "sv",
+      "sourceModelId": 341,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 342,
+      "path": "0342/regular.glb",
+      "bytes": 1371476,
+      "sha": "c4cfdd165776eeea33d92527867a7c0472892e5c",
+      "sourceBlobSha": "c4cfdd165776eeea33d92527867a7c0472892e5c",
+      "sourceGame": "sv",
+      "sourceModelId": 342,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 343,
+      "path": "0343/regular.glb",
+      "bytes": 294672,
+      "sha": "84cf4233b01aa7df2c06bafa8efa76e6df95aba5",
+      "sourceBlobSha": "84cf4233b01aa7df2c06bafa8efa76e6df95aba5",
+      "sourceGame": "swsh",
+      "sourceModelId": 343,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 344,
+      "path": "0344/regular.glb",
+      "bytes": 642892,
+      "sha": "37797db9e458ab9e2b9e8d22c4d753c139a8b482",
+      "sourceBlobSha": "37797db9e458ab9e2b9e8d22c4d753c139a8b482",
+      "sourceGame": "swsh",
+      "sourceModelId": 344,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 345,
+      "path": "0345/regular.glb",
+      "bytes": 394008,
+      "sha": "a08f851a2d5d5705661e8ebc2928977cd119745e",
+      "sourceBlobSha": "a08f851a2d5d5705661e8ebc2928977cd119745e",
+      "sourceGame": "swsh",
+      "sourceModelId": 345,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 346,
+      "path": "0346/regular.glb",
+      "bytes": 449496,
+      "sha": "ceb4955c5fbc908e1d496690da840fecc667f59b",
+      "sourceBlobSha": "ceb4955c5fbc908e1d496690da840fecc667f59b",
+      "sourceGame": "swsh",
+      "sourceModelId": 346,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 347,
+      "path": "0347/regular.glb",
+      "bytes": 536368,
+      "sha": "390179c6a80011a8708501359aa0c45dfa047b7d",
+      "sourceBlobSha": "390179c6a80011a8708501359aa0c45dfa047b7d",
+      "sourceGame": "swsh",
+      "sourceModelId": 347,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 348,
+      "path": "0348/regular.glb",
+      "bytes": 692076,
+      "sha": "80ebe2ebc8808dd3b1925718c82a5ad87e0178fa",
+      "sourceBlobSha": "80ebe2ebc8808dd3b1925718c82a5ad87e0178fa",
+      "sourceGame": "swsh",
+      "sourceModelId": 348,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 349,
@@ -2766,6 +3476,16 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 360,
+      "path": "0360/regular.glb",
+      "bytes": 342032,
+      "sha": "c56fc6e4b0ed91b50f4216450c9c8981572308e1",
+      "sourceBlobSha": "c56fc6e4b0ed91b50f4216450c9c8981572308e1",
+      "sourceGame": "swsh",
+      "sourceModelId": 360,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 361,
       "path": "0361/regular.glb",
       "bytes": 617432,
@@ -2814,6 +3534,16 @@
       "sourceGame": "LA-Poke",
       "sourceModelId": 365,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 369,
+      "path": "0369/regular.glb",
+      "bytes": 359268,
+      "sha": "c1f9245f7119009694f238f7c422bbb05ecc5ad2",
+      "sourceBlobSha": "c1f9245f7119009694f238f7c422bbb05ecc5ad2",
+      "sourceGame": "swsh",
+      "sourceModelId": 369,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 370,
@@ -2964,6 +3694,16 @@
       "sourceGame": "ZA-PokeDLC",
       "sourceModelId": 384,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 385,
+      "path": "0385/regular.glb",
+      "bytes": 2032384,
+      "sha": "039d4fedcedc92f0d5adbdfc1b7826f019fba15c",
+      "sourceBlobSha": "039d4fedcedc92f0d5adbdfc1b7826f019fba15c",
+      "sourceGame": "sv",
+      "sourceModelId": 385,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 387,
@@ -4406,6 +5146,36 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 540,
+      "path": "0540/regular.glb",
+      "bytes": 980544,
+      "sha": "530215346699caeb0ac7fedc766a6e9d4cac6e78",
+      "sourceBlobSha": "530215346699caeb0ac7fedc766a6e9d4cac6e78",
+      "sourceGame": "sv",
+      "sourceModelId": 540,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 541,
+      "path": "0541/regular.glb",
+      "bytes": 775132,
+      "sha": "bdd0fe814d7e540c2877375d7cf26fe5aa345999",
+      "sourceBlobSha": "bdd0fe814d7e540c2877375d7cf26fe5aa345999",
+      "sourceGame": "sv",
+      "sourceModelId": 541,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 542,
+      "path": "0542/regular.glb",
+      "bytes": 1601500,
+      "sha": "9f903bd2acf96db4913e62dc047a774375c5edc9",
+      "sourceBlobSha": "9f903bd2acf96db4913e62dc047a774375c5edc9",
+      "sourceGame": "sv",
+      "sourceModelId": 542,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 543,
       "path": "0543/regular.glb",
       "bytes": 337968,
@@ -4754,6 +5524,26 @@
       "sourceGame": "SV-PokeDLC2",
       "sourceModelId": 579,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 580,
+      "path": "0580/regular.glb",
+      "bytes": 2166804,
+      "sha": "60a5f6fb7bf206ada2675cb5034d3937d80cf45c",
+      "sourceBlobSha": "60a5f6fb7bf206ada2675cb5034d3937d80cf45c",
+      "sourceGame": "sv",
+      "sourceModelId": 580,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 581,
+      "path": "0581/regular.glb",
+      "bytes": 2240996,
+      "sha": "5c6d528aef927c214a8c6764ee8d91c90d74657a",
+      "sourceBlobSha": "5c6d528aef927c214a8c6764ee8d91c90d74657a",
+      "sourceGame": "sv",
+      "sourceModelId": 581,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 582,
@@ -5346,6 +6136,456 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 650,
+      "path": "0650/regular.glb",
+      "bytes": 1388812,
+      "sha": "26ef24924cacc3d75d95d2f975b2860ea8987aa4",
+      "sourceBlobSha": "26ef24924cacc3d75d95d2f975b2860ea8987aa4",
+      "sourceGame": "sv",
+      "sourceModelId": 720,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 651,
+      "path": "0651/regular.glb",
+      "bytes": 1646756,
+      "sha": "b6bfc6269bf854d960c76b78c8af53cf0962579c",
+      "sourceBlobSha": "b6bfc6269bf854d960c76b78c8af53cf0962579c",
+      "sourceGame": "sv",
+      "sourceModelId": 721,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 652,
+      "path": "0652/regular.glb",
+      "bytes": 1960960,
+      "sha": "aaac817b982c301f5961a17bad2bbc4dbbfe595c",
+      "sourceBlobSha": "aaac817b982c301f5961a17bad2bbc4dbbfe595c",
+      "sourceGame": "sv",
+      "sourceModelId": 722,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 653,
+      "path": "0653/regular.glb",
+      "bytes": 3264308,
+      "sha": "9a13da611e9618c5aac7b5d65ffa2c29c0d9c539",
+      "sourceBlobSha": "9a13da611e9618c5aac7b5d65ffa2c29c0d9c539",
+      "sourceGame": "sv",
+      "sourceModelId": 717,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 654,
+      "path": "0654/regular.glb",
+      "bytes": 3382192,
+      "sha": "36b85a010ad199313a89e81dccfa945b6016af50",
+      "sourceBlobSha": "36b85a010ad199313a89e81dccfa945b6016af50",
+      "sourceGame": "sv",
+      "sourceModelId": 718,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 655,
+      "path": "0655/regular.glb",
+      "bytes": 3280832,
+      "sha": "e091a5fb08a6b86dada7304d781434fc5a055f7e",
+      "sourceBlobSha": "e091a5fb08a6b86dada7304d781434fc5a055f7e",
+      "sourceGame": "sv",
+      "sourceModelId": 719,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 656,
+      "path": "0656/regular.glb",
+      "bytes": 1562096,
+      "sha": "7dc367dca73099320af16404383825e7f9cb9696",
+      "sourceBlobSha": "7dc367dca73099320af16404383825e7f9cb9696",
+      "sourceGame": "sv",
+      "sourceModelId": 723,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 657,
+      "path": "0657/regular.glb",
+      "bytes": 1446544,
+      "sha": "ec1d29f0f2f958922ad58dbf285ade5b6ceeb5b9",
+      "sourceBlobSha": "ec1d29f0f2f958922ad58dbf285ade5b6ceeb5b9",
+      "sourceGame": "sv",
+      "sourceModelId": 724,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 659,
+      "path": "0659/regular.glb",
+      "bytes": 522060,
+      "sha": "aafb158c3a75c7bf0f8b2d19a975f3df9261b8ea",
+      "sourceBlobSha": "aafb158c3a75c7bf0f8b2d19a975f3df9261b8ea",
+      "sourceGame": "swsh",
+      "sourceModelId": 711,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 660,
+      "path": "0660/regular.glb",
+      "bytes": 818640,
+      "sha": "216cc602e2a34893533b2682a061e6b0a41649aa",
+      "sourceBlobSha": "216cc602e2a34893533b2682a061e6b0a41649aa",
+      "sourceGame": "swsh",
+      "sourceModelId": 712,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 661,
+      "path": "0661/regular.glb",
+      "bytes": 1969292,
+      "sha": "985e91da1b0f9edd6610c49638ca4042c34be907",
+      "sourceBlobSha": "985e91da1b0f9edd6610c49638ca4042c34be907",
+      "sourceGame": "sv",
+      "sourceModelId": 753,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 662,
+      "path": "0662/regular.glb",
+      "bytes": 2036800,
+      "sha": "adcbc82be8669dc83dcc699f0e7337aabfc956a8",
+      "sourceBlobSha": "adcbc82be8669dc83dcc699f0e7337aabfc956a8",
+      "sourceGame": "sv",
+      "sourceModelId": 754,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 663,
+      "path": "0663/regular.glb",
+      "bytes": 2107048,
+      "sha": "a73901252c620e9e5f539bfe360ffa6e5ac3fee6",
+      "sourceBlobSha": "a73901252c620e9e5f539bfe360ffa6e5ac3fee6",
+      "sourceGame": "sv",
+      "sourceModelId": 755,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 664,
+      "path": "0664/regular.glb",
+      "bytes": 1494820,
+      "sha": "7d88327c3490328efb3e6397dad8eda298ade2bb",
+      "sourceBlobSha": "7d88327c3490328efb3e6397dad8eda298ade2bb",
+      "sourceGame": "sv",
+      "sourceModelId": 706,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 665,
+      "path": "0665/regular.glb",
+      "bytes": 2707744,
+      "sha": "9e5f6c5937230ced7bede6f16ee377591b4cd0c6",
+      "sourceBlobSha": "9e5f6c5937230ced7bede6f16ee377591b4cd0c6",
+      "sourceGame": "sv",
+      "sourceModelId": 707,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 667,
+      "path": "0667/regular.glb",
+      "bytes": 2313344,
+      "sha": "69d7a783f6a780e816e275934a725cbeb2614391",
+      "sourceBlobSha": "69d7a783f6a780e816e275934a725cbeb2614391",
+      "sourceGame": "sv",
+      "sourceModelId": 704,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 668,
+      "path": "0668/regular.glb",
+      "bytes": 2489924,
+      "sha": "666ec91828a3849900e07dea84b2a842dafec509",
+      "sourceBlobSha": "666ec91828a3849900e07dea84b2a842dafec509",
+      "sourceGame": "sv",
+      "sourceModelId": 705,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 672,
+      "path": "0672/regular.glb",
+      "bytes": 2094136,
+      "sha": "c8b5f1613143370b7945fa26f26f74f1a6914d30",
+      "sourceBlobSha": "c8b5f1613143370b7945fa26f26f74f1a6914d30",
+      "sourceGame": "sv",
+      "sourceModelId": 728,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 673,
+      "path": "0673/regular.glb",
+      "bytes": 2470520,
+      "sha": "6e464acbf56742fcce8d366f1fcd8a11893bf8d3",
+      "sourceBlobSha": "6e464acbf56742fcce8d366f1fcd8a11893bf8d3",
+      "sourceGame": "sv",
+      "sourceModelId": 729,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 674,
+      "path": "0674/regular.glb",
+      "bytes": 539412,
+      "sha": "2a26247bb2a25ef10f0a5b0091274954ab087252",
+      "sourceBlobSha": "2a26247bb2a25ef10f0a5b0091274954ab087252",
+      "sourceGame": "swsh",
+      "sourceModelId": 752,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 675,
+      "path": "0675/regular.glb",
+      "bytes": 735300,
+      "sha": "7312c539f4c0d684df59346a62eeab5848280472",
+      "sourceBlobSha": "7312c539f4c0d684df59346a62eeab5848280472",
+      "sourceGame": "swsh",
+      "sourceModelId": 730,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 677,
+      "path": "0677/regular.glb",
+      "bytes": 1756384,
+      "sha": "f46c9785a2be230d3537ef2b173a7ee887ee11fc",
+      "sourceBlobSha": "f46c9785a2be230d3537ef2b173a7ee887ee11fc",
+      "sourceGame": "sv",
+      "sourceModelId": 733,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 678,
+      "path": "0678/regular.glb",
+      "bytes": 2740780,
+      "sha": "c7d722f685a8e1dae1086c40c9c193067a35d77c",
+      "sourceBlobSha": "c7d722f685a8e1dae1086c40c9c193067a35d77c",
+      "sourceGame": "sv",
+      "sourceModelId": 734,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 679,
+      "path": "0679/regular.glb",
+      "bytes": 469404,
+      "sha": "2ca76fbd3198ff74346d6fbba88fc73199018d9d",
+      "sourceBlobSha": "2ca76fbd3198ff74346d6fbba88fc73199018d9d",
+      "sourceGame": "swsh",
+      "sourceModelId": 744,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 680,
+      "path": "0680/regular.glb",
+      "bytes": 850088,
+      "sha": "fdb1f8ff8f27bb3a8d5d6c72d9d70f6b81de74cb",
+      "sourceBlobSha": "fdb1f8ff8f27bb3a8d5d6c72d9d70f6b81de74cb",
+      "sourceGame": "swsh",
+      "sourceModelId": 745,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 682,
+      "path": "0682/regular.glb",
+      "bytes": 552324,
+      "sha": "e7bc2b50aa3a01e3b6c3a47575f78803aa0eaf44",
+      "sourceBlobSha": "e7bc2b50aa3a01e3b6c3a47575f78803aa0eaf44",
+      "sourceGame": "swsh",
+      "sourceModelId": 758,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 683,
+      "path": "0683/regular.glb",
+      "bytes": 980152,
+      "sha": "78a641ac6cae2ef22b43fd562ef05dc4c7fc835f",
+      "sourceBlobSha": "78a641ac6cae2ef22b43fd562ef05dc4c7fc835f",
+      "sourceGame": "swsh",
+      "sourceModelId": 759,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 684,
+      "path": "0684/regular.glb",
+      "bytes": 442208,
+      "sha": "a00192d75bc048837340b0f6ac54137b0cf37f4f",
+      "sourceBlobSha": "a00192d75bc048837340b0f6ac54137b0cf37f4f",
+      "sourceGame": "swsh",
+      "sourceModelId": 742,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 685,
+      "path": "0685/regular.glb",
+      "bytes": 490592,
+      "sha": "f3bf875183f6899dda29ceea1cff3afc18c5c7c2",
+      "sourceBlobSha": "f3bf875183f6899dda29ceea1cff3afc18c5c7c2",
+      "sourceGame": "swsh",
+      "sourceModelId": 743,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 686,
+      "path": "0686/regular.glb",
+      "bytes": 626244,
+      "sha": "e0d69f291436b43b93831cd26ad53796435d8ed8",
+      "sourceBlobSha": "e0d69f291436b43b93831cd26ad53796435d8ed8",
+      "sourceGame": "sv",
+      "sourceModelId": 726,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 687,
+      "path": "0687/regular.glb",
+      "bytes": 1387064,
+      "sha": "f863dd7b6f6190ae0d6668c14e11c123c7a798e5",
+      "sourceBlobSha": "f863dd7b6f6190ae0d6668c14e11c123c7a798e5",
+      "sourceGame": "sv",
+      "sourceModelId": 727,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 688,
+      "path": "0688/regular.glb",
+      "bytes": 570968,
+      "sha": "3a590d29bfd5ce04ef3e5ceb03e8a1892bd55f4c",
+      "sourceBlobSha": "3a590d29bfd5ce04ef3e5ceb03e8a1892bd55f4c",
+      "sourceGame": "swsh",
+      "sourceModelId": 747,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 689,
+      "path": "0689/regular.glb",
+      "bytes": 1018400,
+      "sha": "54adf844c85f8876c736d6afa5bc9fce339ae62d",
+      "sourceBlobSha": "54adf844c85f8876c736d6afa5bc9fce339ae62d",
+      "sourceGame": "swsh",
+      "sourceModelId": 748,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 690,
+      "path": "0690/regular.glb",
+      "bytes": 1355672,
+      "sha": "eb55cac9c50d0fc518da201fc28279b50174ae33",
+      "sourceBlobSha": "eb55cac9c50d0fc518da201fc28279b50174ae33",
+      "sourceGame": "sv",
+      "sourceModelId": 709,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 691,
+      "path": "0691/regular.glb",
+      "bytes": 1770484,
+      "sha": "86e59ed0d2f194d4c50bcc79cbb0f4666f4a5821",
+      "sourceBlobSha": "86e59ed0d2f194d4c50bcc79cbb0f4666f4a5821",
+      "sourceGame": "sv",
+      "sourceModelId": 710,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 692,
+      "path": "0692/regular.glb",
+      "bytes": 1701536,
+      "sha": "389ec516fb76dd5be46ae63442d2282a321f3a74",
+      "sourceBlobSha": "389ec516fb76dd5be46ae63442d2282a321f3a74",
+      "sourceGame": "sv",
+      "sourceModelId": 756,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 693,
+      "path": "0693/regular.glb",
+      "bytes": 1607880,
+      "sha": "e0f1ca92d06f321652aaebb91e959f305b2217db",
+      "sourceBlobSha": "e0f1ca92d06f321652aaebb91e959f305b2217db",
+      "sourceGame": "sv",
+      "sourceModelId": 757,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 694,
+      "path": "0694/regular.glb",
+      "bytes": 653904,
+      "sha": "9dcf8c15c4c97b90ae80c81c7b4ced006dd5b2a7",
+      "sourceBlobSha": "9dcf8c15c4c97b90ae80c81c7b4ced006dd5b2a7",
+      "sourceGame": "swsh",
+      "sourceModelId": 731,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 695,
+      "path": "0695/regular.glb",
+      "bytes": 667436,
+      "sha": "16e789269a00fedc59d34969e5de776f60967ea6",
+      "sourceBlobSha": "16e789269a00fedc59d34969e5de776f60967ea6",
+      "sourceGame": "swsh",
+      "sourceModelId": 732,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 696,
+      "path": "0696/regular.glb",
+      "bytes": 591848,
+      "sha": "ea29e54416d28689e20b0e5d94f6692f1982cd2d",
+      "sourceBlobSha": "ea29e54416d28689e20b0e5d94f6692f1982cd2d",
+      "sourceGame": "swsh",
+      "sourceModelId": 737,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 697,
+      "path": "0697/regular.glb",
+      "bytes": 780664,
+      "sha": "26663ce13cd233df3293104bf11b9cfff2a4a0be",
+      "sourceBlobSha": "26663ce13cd233df3293104bf11b9cfff2a4a0be",
+      "sourceGame": "swsh",
+      "sourceModelId": 738,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 698,
+      "path": "0698/regular.glb",
+      "bytes": 545168,
+      "sha": "f08033e14f1e719e8cdd6a5327e73a7a5cbaa12c",
+      "sourceBlobSha": "f08033e14f1e719e8cdd6a5327e73a7a5cbaa12c",
+      "sourceGame": "swsh",
+      "sourceModelId": 739,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 699,
+      "path": "0699/regular.glb",
+      "bytes": 800056,
+      "sha": "25388e0da102a0f43da0e6c10a6e7ca804dc2812",
+      "sourceBlobSha": "25388e0da102a0f43da0e6c10a6e7ca804dc2812",
+      "sourceGame": "swsh",
+      "sourceModelId": 740,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 700,
+      "path": "0700/regular.glb",
+      "bytes": 3080092,
+      "sha": "7e929e8cf7b87bd71f158d7cf5536ae7a8e6e182",
+      "sourceBlobSha": "7e929e8cf7b87bd71f158d7cf5536ae7a8e6e182",
+      "sourceGame": "sv",
+      "sourceModelId": 767,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 701,
+      "path": "0701/regular.glb",
+      "bytes": 2141428,
+      "sha": "9deb89a8d18778f574f48509d6f716550097fa9c",
+      "sourceBlobSha": "9deb89a8d18778f574f48509d6f716550097fa9c",
+      "sourceGame": "sv",
+      "sourceModelId": 761,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 702,
       "path": "0702/regular.glb",
       "bytes": 827752,
@@ -5406,6 +6646,16 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 708,
+      "path": "0708/regular.glb",
+      "bytes": 901064,
+      "sha": "209b9899932bc2a49b2a1e1d7818f0165f7f6194",
+      "sourceBlobSha": "209b9899932bc2a49b2a1e1d7818f0165f7f6194",
+      "sourceGame": "sv",
+      "sourceModelId": 702,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 709,
       "path": "0709/regular.glb",
       "bytes": 392040,
@@ -5444,6 +6694,36 @@
       "sourceGame": "ZA-Poke",
       "sourceModelId": 712,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 713,
+      "path": "0713/regular.glb",
+      "bytes": 960800,
+      "sha": "092369b72e9197fb1eab3312e85c88120856c486",
+      "sourceBlobSha": "092369b72e9197fb1eab3312e85c88120856c486",
+      "sourceGame": "sv",
+      "sourceModelId": 751,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 714,
+      "path": "0714/regular.glb",
+      "bytes": 2699056,
+      "sha": "9ae903d74a346ad8b0b450b75f189dba25606cf0",
+      "sourceBlobSha": "9ae903d74a346ad8b0b450b75f189dba25606cf0",
+      "sourceGame": "sv",
+      "sourceModelId": 716,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 715,
+      "path": "0715/regular.glb",
+      "bytes": 2703588,
+      "sha": "aa01bf6fd0dd0bbb1f977b62dd6994082c79f627",
+      "sourceBlobSha": "aa01bf6fd0dd0bbb1f977b62dd6994082c79f627",
+      "sourceGame": "sv",
+      "sourceModelId": 762,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 716,
@@ -5646,6 +6926,16 @@
       "sha": "53cc8495108ce0ba99283da92a78ce0eefa659bb",
       "sourceBlobSha": "53cc8495108ce0ba99283da92a78ce0eefa659bb",
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 736,
+      "path": "0736/regular.glb",
+      "bytes": 1572068,
+      "sha": "c0a6b6115a251babb1470c84369d3c1abce3af43",
+      "sourceBlobSha": "c0a6b6115a251babb1470c84369d3c1abce3af43",
+      "sourceGame": "sv",
+      "sourceModelId": 836,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 737,
@@ -5969,6 +7259,26 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 770,
+      "path": "0770/regular.glb",
+      "bytes": 2679800,
+      "sha": "8fedaa94e940980d2a7c717dbe7973cacbe34a7a",
+      "sourceBlobSha": "8fedaa94e940980d2a7c717dbe7973cacbe34a7a",
+      "sourceGame": "sv",
+      "sourceModelId": 823,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 771,
+      "path": "0771/regular.glb",
+      "bytes": 474208,
+      "sha": "2a32db816ea5696e3976961f4037251a91bf4ca2",
+      "sourceBlobSha": "2a32db816ea5696e3976961f4037251a91bf4ca2",
+      "sourceGame": "swsh",
+      "sourceModelId": 821,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 772,
       "path": "0772/regular.glb",
       "bytes": 628756,
@@ -6000,6 +7310,26 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 776,
+      "path": "0776/regular.glb",
+      "bytes": 922136,
+      "sha": "c6a727ec11518e8e7e7d6a7acc90d66781c7b4cd",
+      "sourceBlobSha": "c6a727ec11518e8e7e7d6a7acc90d66781c7b4cd",
+      "sourceGame": "swsh",
+      "sourceModelId": 854,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 777,
+      "path": "0777/regular.glb",
+      "bytes": 987724,
+      "sha": "c6ce2b8248b32d5c63d78efc085f262ed7b7028a",
+      "sourceBlobSha": "c6ce2b8248b32d5c63d78efc085f262ed7b7028a",
+      "sourceGame": "swsh",
+      "sourceModelId": 858,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 779,
       "path": "0779/regular.glb",
       "bytes": 1091068,
@@ -6009,6 +7339,96 @@
       "sha": "8252adaf8300d6cae7f23590ec614894f2596192",
       "sourceBlobSha": "8252adaf8300d6cae7f23590ec614894f2596192",
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 780,
+      "path": "0780/regular.glb",
+      "bytes": 983040,
+      "sha": "8521a66105b210d397abfba7113f07a4497fbb89",
+      "sourceBlobSha": "8521a66105b210d397abfba7113f07a4497fbb89",
+      "sourceGame": "swsh",
+      "sourceModelId": 856,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 781,
+      "path": "0781/regular.glb",
+      "bytes": 1171080,
+      "sha": "8e3b8eee668c0b795fe5804f9feab7f47ccb57d6",
+      "sourceBlobSha": "8e3b8eee668c0b795fe5804f9feab7f47ccb57d6",
+      "sourceGame": "swsh",
+      "sourceModelId": 857,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 782,
+      "path": "0782/regular.glb",
+      "bytes": 2645088,
+      "sha": "4d5d5b90661edf0e26f7562411cda87b7a81df89",
+      "sourceBlobSha": "4d5d5b90661edf0e26f7562411cda87b7a81df89",
+      "sourceGame": "sv",
+      "sourceModelId": 816,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 783,
+      "path": "0783/regular.glb",
+      "bytes": 2859616,
+      "sha": "93d644b02bb2d166cda065dc8b303e10a67e8468",
+      "sourceBlobSha": "93d644b02bb2d166cda065dc8b303e10a67e8468",
+      "sourceGame": "sv",
+      "sourceModelId": 817,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 784,
+      "path": "0784/regular.glb",
+      "bytes": 2664300,
+      "sha": "ec4bb07ef2244032c98d1885fef014a47d4db67e",
+      "sourceBlobSha": "ec4bb07ef2244032c98d1885fef014a47d4db67e",
+      "sourceGame": "sv",
+      "sourceModelId": 818,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 785,
+      "path": "0785/regular.glb",
+      "bytes": 829552,
+      "sha": "40b3714002f7b019df317b2d5c651dd0fd2ddbd3",
+      "sourceBlobSha": "40b3714002f7b019df317b2d5c651dd0fd2ddbd3",
+      "sourceGame": "swsh",
+      "sourceModelId": 830,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 786,
+      "path": "0786/regular.glb",
+      "bytes": 886236,
+      "sha": "5a1e4f0a4946202c26a0ffb3b3bdfea4f7b5ec2f",
+      "sourceBlobSha": "5a1e4f0a4946202c26a0ffb3b3bdfea4f7b5ec2f",
+      "sourceGame": "swsh",
+      "sourceModelId": 831,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 787,
+      "path": "0787/regular.glb",
+      "bytes": 817868,
+      "sha": "44300a23de11ee494918ee7a1fe651d09c7e5912",
+      "sourceBlobSha": "44300a23de11ee494918ee7a1fe651d09c7e5912",
+      "sourceGame": "swsh",
+      "sourceModelId": 832,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 788,
+      "path": "0788/regular.glb",
+      "bytes": 1001604,
+      "sha": "98ec15ed1193cbc0a09d7cccdc8253d3e1e92114",
+      "sourceBlobSha": "98ec15ed1193cbc0a09d7cccdc8253d3e1e92114",
+      "sourceGame": "swsh",
+      "sourceModelId": 833,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 789,
@@ -6053,6 +7473,166 @@
       "sha": "87183d8c03b5d612d35225d2560e0c12c68a4e64",
       "sourceBlobSha": "87183d8c03b5d612d35225d2560e0c12c68a4e64",
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 793,
+      "path": "0793/regular.glb",
+      "bytes": 981800,
+      "sha": "204cb94a40816d3acd27990f76971caffb36ea0d",
+      "sourceBlobSha": "204cb94a40816d3acd27990f76971caffb36ea0d",
+      "sourceGame": "swsh",
+      "sourceModelId": 875,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 794,
+      "path": "0794/regular.glb",
+      "bytes": 1176632,
+      "sha": "2c1fabbea2a9ef7a430fc5ea90e8ff9f613eb3cd",
+      "sourceBlobSha": "2c1fabbea2a9ef7a430fc5ea90e8ff9f613eb3cd",
+      "sourceGame": "swsh",
+      "sourceModelId": 877,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 795,
+      "path": "0795/regular.glb",
+      "bytes": 1036872,
+      "sha": "07aa32487f60d9551694d54af0d652e4b9b7d95a",
+      "sourceBlobSha": "07aa32487f60d9551694d54af0d652e4b9b7d95a",
+      "sourceGame": "swsh",
+      "sourceModelId": 879,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 796,
+      "path": "0796/regular.glb",
+      "bytes": 1085672,
+      "sha": "431c3e6604040f950c0941ec6eca5af6b75483d7",
+      "sourceBlobSha": "431c3e6604040f950c0941ec6eca5af6b75483d7",
+      "sourceGame": "swsh",
+      "sourceModelId": 878,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 797,
+      "path": "0797/regular.glb",
+      "bytes": 1181804,
+      "sha": "845e75e1f50159ee4b4370a770ec0d5c6693b007",
+      "sourceBlobSha": "845e75e1f50159ee4b4370a770ec0d5c6693b007",
+      "sourceGame": "swsh",
+      "sourceModelId": 881,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 798,
+      "path": "0798/regular.glb",
+      "bytes": 722008,
+      "sha": "af68e946dbbb209f582488e26d04948797bf3905",
+      "sourceBlobSha": "af68e946dbbb209f582488e26d04948797bf3905",
+      "sourceGame": "swsh",
+      "sourceModelId": 880,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 799,
+      "path": "0799/regular.glb",
+      "bytes": 1113636,
+      "sha": "304554d403de1186c0b22ab9af8f3aa7feb8b5d8",
+      "sourceBlobSha": "304554d403de1186c0b22ab9af8f3aa7feb8b5d8",
+      "sourceGame": "swsh",
+      "sourceModelId": 876,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 800,
+      "path": "0800/regular.glb",
+      "bytes": 1098856,
+      "sha": "d0862b6a5b7b31c5f7efd3b202602b49749ee7a3",
+      "sourceBlobSha": "d0862b6a5b7b31c5f7efd3b202602b49749ee7a3",
+      "sourceGame": "swsh",
+      "sourceModelId": 865,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 802,
+      "path": "0802/regular.glb",
+      "bytes": 937556,
+      "sha": "55a9d29c6f5f6430ee3679555e5d6803da75ee94",
+      "sourceBlobSha": "55a9d29c6f5f6430ee3679555e5d6803da75ee94",
+      "sourceGame": "swsh",
+      "sourceModelId": 883,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 803,
+      "path": "0803/regular.glb",
+      "bytes": 526316,
+      "sha": "951fff693cdb8f35b5e1f66b652bb939e510152f",
+      "sourceBlobSha": "951fff693cdb8f35b5e1f66b652bb939e510152f",
+      "sourceGame": "swsh",
+      "sourceModelId": 886,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 804,
+      "path": "0804/regular.glb",
+      "bytes": 1075860,
+      "sha": "4ff103ceb0411a48ad4c817bde2bb066897f1767",
+      "sourceBlobSha": "4ff103ceb0411a48ad4c817bde2bb066897f1767",
+      "sourceGame": "swsh",
+      "sourceModelId": 887,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 805,
+      "path": "0805/regular.glb",
+      "bytes": 2355840,
+      "sha": "66ff64ed147f8131e2a05a80c54482a8fd4791e0",
+      "sourceBlobSha": "66ff64ed147f8131e2a05a80c54482a8fd4791e0",
+      "sourceGame": "swsh",
+      "sourceModelId": 884,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 806,
+      "path": "0806/regular.glb",
+      "bytes": 1086528,
+      "sha": "6fa4ebb3b25730e2827499fab15aad39ed51e696",
+      "sourceBlobSha": "6fa4ebb3b25730e2827499fab15aad39ed51e696",
+      "sourceGame": "swsh",
+      "sourceModelId": 885,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 807,
+      "path": "0807/regular.glb",
+      "bytes": 1281524,
+      "sha": "df8e4844408cfc0781dbb9490dba0f642970fcda",
+      "sourceBlobSha": "df8e4844408cfc0781dbb9490dba0f642970fcda",
+      "sourceGame": "swsh",
+      "sourceModelId": 888,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 808,
+      "path": "0808/regular.glb",
+      "bytes": 633300,
+      "sha": "4954708f6eb3b469794e8f1dab76cbc523f66892",
+      "sourceBlobSha": "4954708f6eb3b469794e8f1dab76cbc523f66892",
+      "sourceGame": "swsh",
+      "sourceModelId": 891,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 809,
+      "path": "0809/regular.glb",
+      "bytes": 1440104,
+      "sha": "fd3ece6854dc5c79956bf4293ce28d0b81f4d9f9",
+      "sourceBlobSha": "fd3ece6854dc5c79956bf4293ce28d0b81f4d9f9",
+      "sourceGame": "swsh",
+      "sourceModelId": 892,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 810,
@@ -6221,6 +7801,36 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 826,
+      "path": "0826/regular.glb",
+      "bytes": 1250060,
+      "sha": "ede22af39d3921848e4cddf19e5e30db823da981",
+      "sourceBlobSha": "ede22af39d3921848e4cddf19e5e30db823da981",
+      "sourceGame": "swsh",
+      "sourceModelId": 932,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 827,
+      "path": "0827/regular.glb",
+      "bytes": 889732,
+      "sha": "20969a866bb707324745939f160c9c356d241bb5",
+      "sourceBlobSha": "20969a866bb707324745939f160c9c356d241bb5",
+      "sourceGame": "swsh",
+      "sourceModelId": 901,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 828,
+      "path": "0828/regular.glb",
+      "bytes": 1022768,
+      "sha": "749ce5bbbee69c3462f70bf3314ce374b0aeec5c",
+      "sourceBlobSha": "749ce5bbbee69c3462f70bf3314ce374b0aeec5c",
+      "sourceGame": "swsh",
+      "sourceModelId": 902,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 829,
       "path": "0829/regular.glb",
       "bytes": 448336,
@@ -6385,6 +7995,56 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 846,
+      "path": "0846/regular.glb",
+      "bytes": 1169152,
+      "sha": "f86f9fc273e0f796d16a7b05e29a633407f7a9b4",
+      "sourceBlobSha": "f86f9fc273e0f796d16a7b05e29a633407f7a9b4",
+      "sourceGame": "sv",
+      "sourceModelId": 913,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 847,
+      "path": "0847/regular.glb",
+      "bytes": 1597148,
+      "sha": "6c6e5deb49ac6e628b155eac1cc678a5e90fe635",
+      "sourceBlobSha": "6c6e5deb49ac6e628b155eac1cc678a5e90fe635",
+      "sourceGame": "sv",
+      "sourceModelId": 914,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 848,
+      "path": "0848/regular.glb",
+      "bytes": 1311972,
+      "sha": "4c42de5eeb873e5343217e3ba7604db9b22cb42e",
+      "sourceBlobSha": "4c42de5eeb873e5343217e3ba7604db9b22cb42e",
+      "sourceGame": "sv",
+      "sourceModelId": 921,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 850,
+      "path": "0850/regular.glb",
+      "bytes": 508192,
+      "sha": "7b024c0b89ff152856fe2a073b3ab5810722b90a",
+      "sourceBlobSha": "7b024c0b89ff152856fe2a073b3ab5810722b90a",
+      "sourceGame": "swsh",
+      "sourceModelId": 915,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 851,
+      "path": "0851/regular.glb",
+      "bytes": 1205100,
+      "sha": "72c85f8a22e3043fa69b47663bb74a1fa97b8403",
+      "sourceBlobSha": "72c85f8a22e3043fa69b47663bb74a1fa97b8403",
+      "sourceGame": "swsh",
+      "sourceModelId": 916,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 852,
       "path": "0852/regular.glb",
       "bytes": 334996,
@@ -6403,6 +8063,16 @@
       "sourceGame": "SwSh-PokeGen8",
       "sourceModelId": 965,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 854,
+      "path": "0854/regular.glb",
+      "bytes": 918540,
+      "sha": "d28563ed8a337ec38cbe6f084bc6c93a61b9a73b",
+      "sourceBlobSha": "d28563ed8a337ec38cbe6f084bc6c93a61b9a73b",
+      "sourceGame": "swsh",
+      "sourceModelId": 972,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 856,
@@ -6463,6 +8133,16 @@
       "sourceGame": "SwSh-PokeGen8",
       "sourceModelId": 959,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 864,
+      "path": "0864/regular.glb",
+      "bytes": 3012976,
+      "sha": "9d7623a35f53a72363ee2fff8167d134e42c4970",
+      "sourceBlobSha": "9d7623a35f53a72363ee2fff8167d134e42c4970",
+      "sourceGame": "swsh",
+      "sourceModelId": 947,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 866,
@@ -6942,6 +8622,16 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 922,
+      "path": "0922/regular.glb",
+      "bytes": 2590108,
+      "sha": "3486d2c196474dc36485eaf94e0dec93d612842d",
+      "sourceBlobSha": "3486d2c196474dc36485eaf94e0dec93d612842d",
+      "sourceGame": "sv",
+      "sourceModelId": 1059,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 923,
       "path": "0923/regular.glb",
       "bytes": 527584,
@@ -6952,6 +8642,176 @@
       "sourceEvidence": "original-asset-sha1"
     },
     {
+      "dex": 924,
+      "path": "0924/regular.glb",
+      "bytes": 2995780,
+      "sha": "c1c50c7ae83ad3eead2663257acaf85619746b2c",
+      "sourceBlobSha": "c1c50c7ae83ad3eead2663257acaf85619746b2c",
+      "sourceGame": "sv",
+      "sourceModelId": 1049,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 926,
+      "path": "0926/regular.glb",
+      "bytes": 2265852,
+      "sha": "e535f0dca53c314134849cbc4a4ed606799a3807",
+      "sourceBlobSha": "e535f0dca53c314134849cbc4a4ed606799a3807",
+      "sourceGame": "sv",
+      "sourceModelId": 1074,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 927,
+      "path": "0927/regular.glb",
+      "bytes": 3322536,
+      "sha": "b0c3d78b7798456a13dfbdc762419c48f318d9e3",
+      "sourceBlobSha": "b0c3d78b7798456a13dfbdc762419c48f318d9e3",
+      "sourceGame": "sv",
+      "sourceModelId": 1075,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 928,
+      "path": "0928/regular.glb",
+      "bytes": 834224,
+      "sha": "8104ee11956ef4b69a2896cb40f8655688cc2881",
+      "sourceBlobSha": "8104ee11956ef4b69a2896cb40f8655688cc2881",
+      "sourceGame": "sv",
+      "sourceModelId": 1039,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 929,
+      "path": "0929/regular.glb",
+      "bytes": 1661524,
+      "sha": "9e2050ace7b7e1446440c9e99b5039e91bf83a0f",
+      "sourceBlobSha": "9e2050ace7b7e1446440c9e99b5039e91bf83a0f",
+      "sourceGame": "sv",
+      "sourceModelId": 1040,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 930,
+      "path": "0930/regular.glb",
+      "bytes": 2294088,
+      "sha": "c46a3e5a4e349133c364f91ef535252fdc9e95cb",
+      "sourceBlobSha": "c46a3e5a4e349133c364f91ef535252fdc9e95cb",
+      "sourceGame": "sv",
+      "sourceModelId": 1041,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 931,
+      "path": "0931/regular.glb",
+      "bytes": 1623768,
+      "sha": "e5c8b018d74a04440a6bb82db134a4cec6801481",
+      "sourceBlobSha": "e5c8b018d74a04440a6bb82db134a4cec6801481",
+      "sourceGame": "sv",
+      "sourceModelId": 1064,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 932,
+      "path": "0932/regular.glb",
+      "bytes": 989892,
+      "sha": "d261907cb19033f652c7d08f3d4f1ef45530473c",
+      "sourceBlobSha": "d261907cb19033f652c7d08f3d4f1ef45530473c",
+      "sourceGame": "sv",
+      "sourceModelId": 1067,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 933,
+      "path": "0933/regular.glb",
+      "bytes": 1903452,
+      "sha": "c4e4a162c480593dcf398428718557ba17e1a7ee",
+      "sourceBlobSha": "c4e4a162c480593dcf398428718557ba17e1a7ee",
+      "sourceGame": "sv",
+      "sourceModelId": 1068,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 934,
+      "path": "0934/regular.glb",
+      "bytes": 1869944,
+      "sha": "f4a47958e1093c6cd7eb7b77e57bc60c26971ce8",
+      "sourceBlobSha": "f4a47958e1093c6cd7eb7b77e57bc60c26971ce8",
+      "sourceGame": "sv",
+      "sourceModelId": 1069,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 935,
+      "path": "0935/regular.glb",
+      "bytes": 564900,
+      "sha": "e7e1b62aac1bcc73c46493c47321842e2844462a",
+      "sourceBlobSha": "e7e1b62aac1bcc73c46493c47321842e2844462a",
+      "sourceGame": "sv",
+      "sourceModelId": 1107,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 936,
+      "path": "0936/regular.glb",
+      "bytes": 1947436,
+      "sha": "8e9af15e6afbfbf83f86101635e09c60a48150c1",
+      "sourceBlobSha": "8e9af15e6afbfbf83f86101635e09c60a48150c1",
+      "sourceGame": "sv",
+      "sourceModelId": 1108,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 937,
+      "path": "0937/regular.glb",
+      "bytes": 2741404,
+      "sha": "482c00211c8428896190e93aac2cd11ee2d49a07",
+      "sourceBlobSha": "482c00211c8428896190e93aac2cd11ee2d49a07",
+      "sourceGame": "sv",
+      "sourceModelId": 1109,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 938,
+      "path": "0938/regular.glb",
+      "bytes": 558472,
+      "sha": "4469b73875a7feacf127ad664227ec8f4d287c69",
+      "sourceBlobSha": "4469b73875a7feacf127ad664227ec8f4d287c69",
+      "sourceGame": "sv",
+      "sourceModelId": 1044,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 939,
+      "path": "0939/regular.glb",
+      "bytes": 934412,
+      "sha": "d74400acff94284ab2f36042bf9715dd18f96a9d",
+      "sourceBlobSha": "d74400acff94284ab2f36042bf9715dd18f96a9d",
+      "sourceGame": "sv",
+      "sourceModelId": 1045,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 940,
+      "path": "0940/regular.glb",
+      "bytes": 2098004,
+      "sha": "42f0534953e8ef7b56ec0513fdb12fbc7e307294",
+      "sourceBlobSha": "42f0534953e8ef7b56ec0513fdb12fbc7e307294",
+      "sourceGame": "sv",
+      "sourceModelId": 1061,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 941,
+      "path": "0941/regular.glb",
+      "bytes": 2039924,
+      "sha": "61a2ea10cb77ae2e8c7d666ada68c93ce2eb48b4",
+      "sourceBlobSha": "61a2ea10cb77ae2e8c7d666ada68c93ce2eb48b4",
+      "sourceGame": "sv",
+      "sourceModelId": 1062,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
       "dex": 942,
       "path": "0942/regular.glb",
       "bytes": 840576,
@@ -6960,6 +8820,216 @@
       "sourceGame": "ZA-PokeDLC",
       "sourceModelId": 942,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 943,
+      "path": "0943/regular.glb",
+      "bytes": 2952160,
+      "sha": "13d3215ccce567795e661e4563aa1722e820998c",
+      "sourceBlobSha": "13d3215ccce567795e661e4563aa1722e820998c",
+      "sourceGame": "sv",
+      "sourceModelId": 1077,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 944,
+      "path": "0944/regular.glb",
+      "bytes": 1432940,
+      "sha": "bcea8687b0043e61aa87c63d1f36789af17a56cd",
+      "sourceBlobSha": "bcea8687b0043e61aa87c63d1f36789af17a56cd",
+      "sourceGame": "sv",
+      "sourceModelId": 1072,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 945,
+      "path": "0945/regular.glb",
+      "bytes": 2787668,
+      "sha": "5e2557b815ac33199f62f536d8b66182485e7e9f",
+      "sourceBlobSha": "5e2557b815ac33199f62f536d8b66182485e7e9f",
+      "sourceGame": "sv",
+      "sourceModelId": 1073,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 946,
+      "path": "0946/regular.glb",
+      "bytes": 2236156,
+      "sha": "db699bd7401e766ffbf8fb41309bd2a3de5b7540",
+      "sourceBlobSha": "db699bd7401e766ffbf8fb41309bd2a3de5b7540",
+      "sourceGame": "sv",
+      "sourceModelId": 1078,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 947,
+      "path": "0947/regular.glb",
+      "bytes": 2912560,
+      "sha": "8ca52f3cd71004d2827917a0b8206edff46c0d84",
+      "sourceBlobSha": "8ca52f3cd71004d2827917a0b8206edff46c0d84",
+      "sourceGame": "sv",
+      "sourceModelId": 1079,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 948,
+      "path": "0948/regular.glb",
+      "bytes": 1057212,
+      "sha": "9886ec13087507a1d808627da0fa2306e141882a",
+      "sourceBlobSha": "9886ec13087507a1d808627da0fa2306e141882a",
+      "sourceGame": "sv",
+      "sourceModelId": 1110,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 949,
+      "path": "0949/regular.glb",
+      "bytes": 2242472,
+      "sha": "9006ec022c1dd1b16de9d4a890282086cad9652b",
+      "sourceBlobSha": "9006ec022c1dd1b16de9d4a890282086cad9652b",
+      "sourceGame": "sv",
+      "sourceModelId": 1111,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 950,
+      "path": "0950/regular.glb",
+      "bytes": 2433360,
+      "sha": "add5576d9a0b30b000b1b7e6d589f4c3c7b523a5",
+      "sourceBlobSha": "add5576d9a0b30b000b1b7e6d589f4c3c7b523a5",
+      "sourceGame": "sv",
+      "sourceModelId": 1066,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 951,
+      "path": "0951/regular.glb",
+      "bytes": 1756368,
+      "sha": "e6de6ffde5f0b4766c502ee5b0bc861b85e988e8",
+      "sourceBlobSha": "e6de6ffde5f0b4766c502ee5b0bc861b85e988e8",
+      "sourceGame": "sv",
+      "sourceModelId": 1042,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 952,
+      "path": "0952/regular.glb",
+      "bytes": 1717884,
+      "sha": "57f34fea6fd7e2d86c00966f9a6d8ddd29bef64d",
+      "sourceBlobSha": "57f34fea6fd7e2d86c00966f9a6d8ddd29bef64d",
+      "sourceGame": "sv",
+      "sourceModelId": 1043,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 953,
+      "path": "0953/regular.glb",
+      "bytes": 2633424,
+      "sha": "8e35eca49a69c4b6b2c6a3161a39337360155170",
+      "sourceBlobSha": "8e35eca49a69c4b6b2c6a3161a39337360155170",
+      "sourceGame": "sv",
+      "sourceModelId": 1026,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 954,
+      "path": "0954/regular.glb",
+      "bytes": 1346664,
+      "sha": "51e06122a728f2a694432fe153f443d396caf1ff",
+      "sourceBlobSha": "51e06122a728f2a694432fe153f443d396caf1ff",
+      "sourceGame": "sv",
+      "sourceModelId": 1027,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 955,
+      "path": "0955/regular.glb",
+      "bytes": 1396852,
+      "sha": "d8ae1d17d024c96eae325e1920b6fc429c838d28",
+      "sourceBlobSha": "d8ae1d17d024c96eae325e1920b6fc429c838d28",
+      "sourceGame": "sv",
+      "sourceModelId": 1030,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 956,
+      "path": "0956/regular.glb",
+      "bytes": 1750892,
+      "sha": "51b4f091ca9aceaaf5bf85ca6ceacacafc31d0c9",
+      "sourceBlobSha": "51b4f091ca9aceaaf5bf85ca6ceacacafc31d0c9",
+      "sourceGame": "sv",
+      "sourceModelId": 1031,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 957,
+      "path": "0957/regular.glb",
+      "bytes": 1670348,
+      "sha": "508632d480fae1e6dc63cf48b234b2ef1f8e2351",
+      "sourceBlobSha": "508632d480fae1e6dc63cf48b234b2ef1f8e2351",
+      "sourceGame": "sv",
+      "sourceModelId": 1104,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 958,
+      "path": "0958/regular.glb",
+      "bytes": 2297000,
+      "sha": "df6436e7c1e5ef7a1883826b6844bbd7221f5f7a",
+      "sourceBlobSha": "df6436e7c1e5ef7a1883826b6844bbd7221f5f7a",
+      "sourceGame": "sv",
+      "sourceModelId": 1105,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 959,
+      "path": "0959/regular.glb",
+      "bytes": 2036532,
+      "sha": "6ecb53fa1112d66d6318e9c7cdf3557b94498285",
+      "sourceBlobSha": "6ecb53fa1112d66d6318e9c7cdf3557b94498285",
+      "sourceGame": "sv",
+      "sourceModelId": 1106,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 960,
+      "path": "0960/regular.glb",
+      "bytes": 1721636,
+      "sha": "1ab6d5b346a259a0703cc22ea2df9c12d9d40480",
+      "sourceBlobSha": "1ab6d5b346a259a0703cc22ea2df9c12d9d40480",
+      "sourceGame": "sv",
+      "sourceModelId": 1033,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 961,
+      "path": "0961/regular.glb",
+      "bytes": 1688048,
+      "sha": "fc4d81608446e1bea59e1fb213848115ad7e9ff9",
+      "sourceBlobSha": "fc4d81608446e1bea59e1fb213848115ad7e9ff9",
+      "sourceGame": "sv",
+      "sourceModelId": 1034,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 962,
+      "path": "0962/regular.glb",
+      "bytes": 2426116,
+      "sha": "00d673f77865661dd3441e0f3e8fdf1d9041f8c9",
+      "sourceBlobSha": "00d673f77865661dd3441e0f3e8fdf1d9041f8c9",
+      "sourceGame": "sv",
+      "sourceModelId": 1063,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 963,
+      "path": "0963/regular.glb",
+      "bytes": 881516,
+      "sha": "6e236634d966eb33f6139bb29a9ddc81900ef057",
+      "sourceBlobSha": "6e236634d966eb33f6139bb29a9ddc81900ef057",
+      "sourceGame": "sv",
+      "sourceModelId": 1037,
+      "sourceEvidence": "embedded-game-source-id"
     },
     {
       "dex": 964,
@@ -6980,6 +9050,446 @@
       "sourceGame": "ZA-PokeDLC",
       "sourceModelId": 965,
       "sourceEvidence": "original-asset-sha1"
+    },
+    {
+      "dex": 966,
+      "path": "0966/regular.glb",
+      "bytes": 2293608,
+      "sha": "52a0b2d1487b913b9acb5d1a13f09e7c38803de0",
+      "sourceBlobSha": "52a0b2d1487b913b9acb5d1a13f09e7c38803de0",
+      "sourceGame": "sv",
+      "sourceModelId": 1047,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 967,
+      "path": "0967/regular.glb",
+      "bytes": 1751600,
+      "sha": "60a086944b7fd876de9a371c0ae33576b2dcc2dd",
+      "sourceBlobSha": "60a086944b7fd876de9a371c0ae33576b2dcc2dd",
+      "sourceGame": "sv",
+      "sourceModelId": 1057,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 968,
+      "path": "0968/regular.glb",
+      "bytes": 906776,
+      "sha": "dcb9f4720f8a51f4e82547e09787418f0f34bcc1",
+      "sourceBlobSha": "dcb9f4720f8a51f4e82547e09787418f0f34bcc1",
+      "sourceGame": "sv",
+      "sourceModelId": 1048,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 969,
+      "path": "0969/regular.glb",
+      "bytes": 882192,
+      "sha": "97f00f0862af4c2a172151fedc22216a5ac44bf7",
+      "sourceBlobSha": "97f00f0862af4c2a172151fedc22216a5ac44bf7",
+      "sourceGame": "sv",
+      "sourceModelId": 1070,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 970,
+      "path": "0970/regular.glb",
+      "bytes": 1470620,
+      "sha": "ffbd0201c79ba8e0f1279c4efdad70584d4e60de",
+      "sourceBlobSha": "ffbd0201c79ba8e0f1279c4efdad70584d4e60de",
+      "sourceGame": "sv",
+      "sourceModelId": 1071,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 971,
+      "path": "0971/regular.glb",
+      "bytes": 3068964,
+      "sha": "cc18a7234feeadad12e84272d0aaadd29a603ee1",
+      "sourceBlobSha": "cc18a7234feeadad12e84272d0aaadd29a603ee1",
+      "sourceGame": "sv",
+      "sourceModelId": 1028,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 972,
+      "path": "0972/regular.glb",
+      "bytes": 3158900,
+      "sha": "4d2d56edfbc38ff8ae995f5f64c59f38c8f17882",
+      "sourceBlobSha": "4d2d56edfbc38ff8ae995f5f64c59f38c8f17882",
+      "sourceGame": "sv",
+      "sourceModelId": 1029,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 973,
+      "path": "0973/regular.glb",
+      "bytes": 2535496,
+      "sha": "2f6f8e4c2a9940e2a81e1158ec26508add83e28b",
+      "sourceBlobSha": "2f6f8e4c2a9940e2a81e1158ec26508add83e28b",
+      "sourceGame": "sv",
+      "sourceModelId": 1065,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 974,
+      "path": "0974/regular.glb",
+      "bytes": 895456,
+      "sha": "ca207bd2677fbbd90db5c8edb039cbe8f19e3664",
+      "sourceBlobSha": "ca207bd2677fbbd90db5c8edb039cbe8f19e3664",
+      "sourceGame": "sv",
+      "sourceModelId": 1051,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 975,
+      "path": "0975/regular.glb",
+      "bytes": 1438076,
+      "sha": "d86be7a8fb18d717328392a3716dd74b2f21daad",
+      "sourceBlobSha": "d86be7a8fb18d717328392a3716dd74b2f21daad",
+      "sourceGame": "sv",
+      "sourceModelId": 1052,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 976,
+      "path": "0976/regular.glb",
+      "bytes": 1168992,
+      "sha": "12d9a6c5782e36ab9b50ddd2e1cca2b53935a2a2",
+      "sourceBlobSha": "12d9a6c5782e36ab9b50ddd2e1cca2b53935a2a2",
+      "sourceGame": "sv",
+      "sourceModelId": 1036,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 977,
+      "path": "0977/regular.glb",
+      "bytes": 2046020,
+      "sha": "f74c162b6880b02f2849621e2a9b0f5a1758327e",
+      "sourceBlobSha": "f74c162b6880b02f2849621e2a9b0f5a1758327e",
+      "sourceGame": "sv",
+      "sourceModelId": 1035,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 979,
+      "path": "0979/regular.glb",
+      "bytes": 2966688,
+      "sha": "c4bf762cc0950b75da680cb28d073d60cc4ec5f5",
+      "sourceBlobSha": "c4bf762cc0950b75da680cb28d073d60cc4ec5f5",
+      "sourceGame": "sv",
+      "sourceModelId": 1114,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 981,
+      "path": "0981/regular.glb",
+      "bytes": 3934012,
+      "sha": "ffda6b7daccee54a6f167952dd6f2ed500f87be1",
+      "sourceBlobSha": "ffda6b7daccee54a6f167952dd6f2ed500f87be1",
+      "sourceGame": "sv",
+      "sourceModelId": 1032,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 983,
+      "path": "0983/regular.glb",
+      "bytes": 2295324,
+      "sha": "ee296694845b9b4155eec931d1477187578fa0b6",
+      "sourceBlobSha": "ee296694845b9b4155eec931d1477187578fa0b6",
+      "sourceGame": "sv",
+      "sourceModelId": 1112,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 984,
+      "path": "0984/regular.glb",
+      "bytes": 3244360,
+      "sha": "80de88eef5bf5383cea420f15a3f87b2723b607f",
+      "sourceBlobSha": "80de88eef5bf5383cea420f15a3f87b2723b607f",
+      "sourceGame": "sv",
+      "sourceModelId": 1082,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 985,
+      "path": "0985/regular.glb",
+      "bytes": 2669416,
+      "sha": "6c4551ecb8ad94d45133a49733334e33fa92698e",
+      "sourceBlobSha": "6c4551ecb8ad94d45133a49733334e33fa92698e",
+      "sourceGame": "sv",
+      "sourceModelId": 1086,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 986,
+      "path": "0986/regular.glb",
+      "bytes": 2122580,
+      "sha": "51d696b7dd9da89e8d9ca1a0cde392a55f0d9e9a",
+      "sourceBlobSha": "51d696b7dd9da89e8d9ca1a0cde392a55f0d9e9a",
+      "sourceGame": "sv",
+      "sourceModelId": 1083,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 987,
+      "path": "0987/regular.glb",
+      "bytes": 2797048,
+      "sha": "98018d3fd15b1363eee62d5e898636dd813583b3",
+      "sourceBlobSha": "98018d3fd15b1363eee62d5e898636dd813583b3",
+      "sourceGame": "sv",
+      "sourceModelId": 1087,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 988,
+      "path": "0988/regular.glb",
+      "bytes": 3237936,
+      "sha": "3e11ef2fdd50c0d7e038a2874618e934909a966f",
+      "sourceBlobSha": "3e11ef2fdd50c0d7e038a2874618e934909a966f",
+      "sourceGame": "sv",
+      "sourceModelId": 1088,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 989,
+      "path": "0989/regular.glb",
+      "bytes": 3094116,
+      "sha": "b39fed7c1deb1102921b0ab0a1d318b32491e8f2",
+      "sourceBlobSha": "b39fed7c1deb1102921b0ab0a1d318b32491e8f2",
+      "sourceGame": "sv",
+      "sourceModelId": 1085,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 993,
+      "path": "0993/regular.glb",
+      "bytes": 1087132,
+      "sha": "71851c8c17f53ccb9bbea373e5d0a5d1dff7aaa3",
+      "sourceBlobSha": "71851c8c17f53ccb9bbea373e5d0a5d1dff7aaa3",
+      "sourceGame": "sv",
+      "sourceModelId": 1094,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 995,
+      "path": "0995/regular.glb",
+      "bytes": 1331824,
+      "sha": "949a8d6aa11be385be4c81a6170ef4f49f19aac0",
+      "sourceBlobSha": "949a8d6aa11be385be4c81a6170ef4f49f19aac0",
+      "sourceGame": "sv",
+      "sourceModelId": 1095,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 996,
+      "path": "0996/regular.glb",
+      "bytes": 1075436,
+      "sha": "4c9f795af7f94a9402fb69b23ba1a90029b71730",
+      "sourceBlobSha": "4c9f795af7f94a9402fb69b23ba1a90029b71730",
+      "sourceGame": "sv",
+      "sourceModelId": 1053,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 997,
+      "path": "0997/regular.glb",
+      "bytes": 1202584,
+      "sha": "bc6ef1b3396ac6371ee29c794f57681c42ddca15",
+      "sourceBlobSha": "bc6ef1b3396ac6371ee29c794f57681c42ddca15",
+      "sourceGame": "sv",
+      "sourceModelId": 1054,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 998,
+      "path": "0998/regular.glb",
+      "bytes": 1719400,
+      "sha": "b366ec07e118b3989370bdab365eb40ee1de694e",
+      "sourceBlobSha": "b366ec07e118b3989370bdab365eb40ee1de694e",
+      "sourceGame": "sv",
+      "sourceModelId": 1055,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1000,
+      "path": "1000/regular.glb",
+      "bytes": 890792,
+      "sha": "03bd84a69592f1db47d28b830c3101a1558e2eb4",
+      "sourceBlobSha": "03bd84a69592f1db47d28b830c3101a1558e2eb4",
+      "sourceGame": "sv",
+      "sourceModelId": 1081,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1001,
+      "path": "1001/regular.glb",
+      "bytes": 3528656,
+      "sha": "f11828b072bc9f5417a07bcb02cfb12bd3e728d9",
+      "sourceBlobSha": "f11828b072bc9f5417a07bcb02cfb12bd3e728d9",
+      "sourceGame": "sv",
+      "sourceModelId": 1100,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1002,
+      "path": "1002/regular.glb",
+      "bytes": 3107196,
+      "sha": "c9f91e3ba4d20cdbf0655d8014638022c8e6378f",
+      "sourceBlobSha": "c9f91e3ba4d20cdbf0655d8014638022c8e6378f",
+      "sourceGame": "sv",
+      "sourceModelId": 1099,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1003,
+      "path": "1003/regular.glb",
+      "bytes": 2624860,
+      "sha": "c5e87dfdd627cb31ab820c2ee5f29b18cac66d23",
+      "sourceBlobSha": "c5e87dfdd627cb31ab820c2ee5f29b18cac66d23",
+      "sourceGame": "sv",
+      "sourceModelId": 1098,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1004,
+      "path": "1004/regular.glb",
+      "bytes": 1763904,
+      "sha": "10c2c09b70b50b83aa5f282dfeb01840da8eb272",
+      "sourceBlobSha": "10c2c09b70b50b83aa5f282dfeb01840da8eb272",
+      "sourceGame": "sv",
+      "sourceModelId": 1101,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1005,
+      "path": "1005/regular.glb",
+      "bytes": 3460148,
+      "sha": "cf51261231eb5cc7d8a9ba427108833d637c3c2a",
+      "sourceBlobSha": "cf51261231eb5cc7d8a9ba427108833d637c3c2a",
+      "sourceGame": "sv",
+      "sourceModelId": 1089,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1006,
+      "path": "1006/regular.glb",
+      "bytes": 901748,
+      "sha": "da1bfbf218841faa6ab7414ee76da9e413c157d5",
+      "sourceBlobSha": "da1bfbf218841faa6ab7414ee76da9e413c157d5",
+      "sourceGame": "sv",
+      "sourceModelId": 1097,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1011,
+      "path": "1011/regular.glb",
+      "bytes": 769792,
+      "sha": "8952220eaed6760433f5ef997c9f3d4f22c63cf1",
+      "sourceBlobSha": "8952220eaed6760433f5ef997c9f3d4f22c63cf1",
+      "sourceGame": "sv",
+      "sourceModelId": 1121,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1014,
+      "path": "1014/regular.glb",
+      "bytes": 3568400,
+      "sha": "d151c1d26aaef90ceb415d586aebda6751678e54",
+      "sourceBlobSha": "d151c1d26aaef90ceb415d586aebda6751678e54",
+      "sourceGame": "sv",
+      "sourceModelId": 1123,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1015,
+      "path": "1015/regular.glb",
+      "bytes": 3412760,
+      "sha": "cd4eac97300004b9b0330c4b9fa8bb9936236ebe",
+      "sourceBlobSha": "cd4eac97300004b9b0330c4b9fa8bb9936236ebe",
+      "sourceGame": "sv",
+      "sourceModelId": 1124,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1016,
+      "path": "1016/regular.glb",
+      "bytes": 2392980,
+      "sha": "41087d62805fcb221651b8f649518eafcb84ced7",
+      "sourceBlobSha": "41087d62805fcb221651b8f649518eafcb84ced7",
+      "sourceGame": "sv",
+      "sourceModelId": 1125,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1018,
+      "path": "1018/regular.glb",
+      "bytes": 1497728,
+      "sha": "284ba96ba78d63e1a72739f236943a8572e5c8a5",
+      "sourceBlobSha": "284ba96ba78d63e1a72739f236943a8572e5c8a5",
+      "sourceGame": "sv",
+      "sourceModelId": 1132,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1019,
+      "path": "1019/regular.glb",
+      "bytes": 2938140,
+      "sha": "b2dc95352db3ffdec665e5ee08191af73d844224",
+      "sourceBlobSha": "b2dc95352db3ffdec665e5ee08191af73d844224",
+      "sourceGame": "sv",
+      "sourceModelId": 1122,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1020,
+      "path": "1020/regular.glb",
+      "bytes": 2934024,
+      "sha": "e05f922581350404b959e669660a20ffe384b697",
+      "sourceBlobSha": "e05f922581350404b959e669660a20ffe384b697",
+      "sourceGame": "sv",
+      "sourceModelId": 1126,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1021,
+      "path": "1021/regular.glb",
+      "bytes": 2910196,
+      "sha": "b332c51adda816d91215fe0e930274e267309dad",
+      "sourceBlobSha": "b332c51adda816d91215fe0e930274e267309dad",
+      "sourceGame": "sv",
+      "sourceModelId": 1127,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1022,
+      "path": "1022/regular.glb",
+      "bytes": 1396652,
+      "sha": "98e52ce78b031ece86928fd5c74d749f1aa5be05",
+      "sourceBlobSha": "98e52ce78b031ece86928fd5c74d749f1aa5be05",
+      "sourceGame": "sv",
+      "sourceModelId": 1129,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1023,
+      "path": "1023/regular.glb",
+      "bytes": 1173472,
+      "sha": "e21737fd3466e168c33fb6b0b075c43a82a48aeb",
+      "sourceBlobSha": "e21737fd3466e168c33fb6b0b075c43a82a48aeb",
+      "sourceGame": "sv",
+      "sourceModelId": 1128,
+      "sourceEvidence": "embedded-game-source-id"
+    },
+    {
+      "dex": 1025,
+      "path": "1025/regular.glb",
+      "bytes": 1352780,
+      "sha": "014712a9a46134f61c3a5478a5e74c7e6c796fec",
+      "sourceBlobSha": "014712a9a46134f61c3a5478a5e74c7e6c796fec",
+      "sourceGame": "sv",
+      "sourceModelId": 1131,
+      "sourceEvidence": "embedded-game-source-id"
     }
   ]
 }
